@@ -1,27 +1,35 @@
-# Hi, I'm Rehman Malik
+# Hi, I'm Rehman Malik 👋
 
-**BS Computer Science Graduate | Python · Django · Data Analytics & Cyber Security**
+**BS Computer Science Graduate | Python & Django Developer | AI Healthcare Systems**
 
-PEEF Scholar from Pakistan, building AI-powered solutions for real-world problems. My final-year project **MyMedicine** — an AI-enabled web-based pharmacy system — is live and serving users.
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black)
+![Cyber Security](https://img.shields.io/badge/Cyber_Security-111111?style=flat)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
-## Featured Project
+Fresh BS Computer Science graduate (University of Peshawar, 2026) building practical AI systems for healthcare — and learning in public.
 
-### [MyMedicine](https://github.com/rehmanmaliksafi-star/MyMedicine) — AI-Enabled Web-Based Pharmacy System
-- Django-based online pharmacy with prescription upload, AI chatbot (MediBot) and Easypaisa payments
-- **Live demo:** https://rehmanmalik.pythonanywhere.com/
+## 🚀 Featured Projects
 
-## Skills
-- **Languages & Frameworks:** Python, Django, SQL
-- **Data:** Power BI, Data Analytics, Data Cleaning
-- **Networking & Security:** CCNA, Cybersecurity
-- **Tools:** Git, GitHub, Linux
+### [MyMedicine](https://github.com/rehmanmaliksafi-star/MyMedicine) — AI-Enabled Pharmacy & Healthcare Platform
+Live at [rehmanmalik.pythonanywhere.com](https://rehmanmalik.pythonanywhere.com/) — MediBot AI chatbot, Drug–Drug Interaction flagging, and a complete prescription workflow. My final-year project, deployed and running.
 
-## Certifications
-- CCNA Networking
-- Google Data Analytics
-- Artificial Intelligence
+### [codealpha_tasks](https://github.com/rehmanmaliksafi-star/codealpha_tasks) — Practical Python Cyber Security Tools
+**PhishShield_Daily** — CLI phishing/scam detector with risk scoring. **MedVault_Privacy_Guard** — sensitive-data leak and password-hygiene scanner. Built during my CodeAlpha Cyber Security internship.
 
-## Connect with me
-- **LinkedIn:** https://www.linkedin.com/in/rehman-malik-safi-979627227
-- **Email:** rehmanmaliksafi@gmail.com
-- **Fiverr:** https://www.fiverr.com/rehmanmaliksafi
+## 🎓 Education & Credentials
+
+- **BS Computer Science** — University of Peshawar (2026), CGPA 3.35/4.00
+- **PEEF Scholar** (2022–2026)
+- **Cisco CCNA Track** — Coursera
+- **Google Data Analytics** — Coursera
+- **GIKI PM INSPIRE Training** — Digital IC Design & Verification (applied Nov 2026; shortlisting awaited)
+
+## 🤝 Connect
+
+- 💼 LinkedIn: [linkedin.com/in/rehman-malik-safi-979627227](https://www.linkedin.com/in/rehman-malik-safi-979627227)
+- 🛠️ Fiverr: [fiverr.com/rehmanmaliksafi](https://www.fiverr.com/rehmanmaliksafi)
+- 📧 Email: rehmanmaliksafi@gmail.com
