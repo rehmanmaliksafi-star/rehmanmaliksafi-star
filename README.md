@@ -26,9 +26,9 @@ Live at [rehmanmalik.pythonanywhere.com](https://rehmanmalik.pythonanywhere.com/
 - **PEEF Scholar** (2022–2026)
 - **Cisco CCNA Track** — Coursera
 - **Google Data Analytics** — Coursera
-- **GIKI PM INSPIRE Training** — Digital IC Design & Verification (applied Nov 2026; shortlisting awaited)
+- **Certificate of Participation** — "Digital Empowerment through AI and Cyber Security" Workshop, GIKI & DoST KP (August 23–25, 2025)
 
-## 🤝 Connect
+## Connect
 
 - 💼 LinkedIn: [linkedin.com/in/rehman-malik-safi-979627227](https://www.linkedin.com/in/rehman-malik-safi-979627227)
 - 🛠️ Fiverr: [fiverr.com/rehmanmaliksafi](https://www.fiverr.com/rehmanmaliksafi)
